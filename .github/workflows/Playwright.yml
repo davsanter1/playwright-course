@@ -1,0 +1,10 @@
+name: Playwright Test
+on:
+  push:
+    branches: {main}
+jobs:
+  plawirghttest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v2
